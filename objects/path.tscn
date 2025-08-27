@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://b4ksb0nhsngry"]
+
+[ext_resource type="PackedScene" uid="uid://oex5nlatli0u" path="res://objects/tilemap.glb" id="1_51gxx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_51gxx"]
+
+[node name="tilemap" instance=ExtResource("1_51gxx")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Grass" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Grass/StaticBody3D" index="0"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+shape = SubResource("BoxShape3D_51gxx")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Path Turn" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Path Turn/StaticBody3D" index="0"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+shape = SubResource("BoxShape3D_51gxx")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Path" index="0"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Path/StaticBody3D" index="0"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+shape = SubResource("BoxShape3D_51gxx")
